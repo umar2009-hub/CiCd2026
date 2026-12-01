@@ -4,7 +4,7 @@ trigger:
 pool:
   name: Default
   demands:
-  - Agent.Name -equals SUHANI05
+  - Agent.Name -equals UmarAgent
 
 stages:
 
@@ -63,7 +63,7 @@ stages:
     - task: AzureWebApp@1
       displayName: Deploy EmployeeAPI to Azure
       inputs:
-        azureSubscription: 'UmarCiCdConnection'
+        azureSubscription: 'CICDServiceUmar'
         appType: 'webApp'
-        appName: 'cicd2026umar'
+        appName: 'CICDUmarHCL'
         package: '$(Pipeline.Workspace)/drop'
